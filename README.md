@@ -8,8 +8,6 @@
 
 **2026.03 – 현재** · [텔링(라이프멘토)](https://tellingreal.com/)에서 구직자의 경험 정리와 자기소개서 작성, 면접 준비를 돕습니다.
 
-사용자 의견과 GA 이탈 데이터를 바탕으로 화면을 기획하고 디자인합니다. 챗봇 응답 스트리밍을 구현하고, Swagger에서 API 타입과 훅을 자동 생성하는 과정을 구축했습니다. [실무 사례 보기](https://portfolio2026-tau-seven.vercel.app/projects/lifemento)
-
 ## 대표 프로젝트
 
 ### [피크다](https://github.com/peakda/peakda-front) · 계절 명소 탐색
