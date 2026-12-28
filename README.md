@@ -34,7 +34,7 @@
 - **서버와 인프라** · NestJS, Prisma, PostgreSQL, AWS S3, Docker
 - **개발·검증** · Orval, Vitest, 브라우저 성능 분석
 
-## 최근 기술 글
+## 최근 Velog
 
 <!-- BLOG-POST-LIST:START -->
 - [[Docker] 도커 엔진의 핵심 개념부터 활용 방법까지 알아보기](https://velog.io/@10012/Docker-%EB%8F%84%EC%BB%A4-%EC%97%94%EC%A7%84%EC%9D%98-%ED%95%B5%EC%8B%AC-%EA%B0%9C%EB%85%90%EB%B6%80%ED%84%B0-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95%EA%B9%8C%EC%A7%80-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
