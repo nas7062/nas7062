@@ -6,7 +6,7 @@
 
 ## 크루베이션 · 프론트엔드 개발자
 
-**2026.03 – 현재** · [텔링(라이프멘토)](https://tellingreal.com/)에서 구직자의 경험 정리와 자기소개서 작성, 면접 준비를 돕습니다.
+**2026.03 – 현재** · AI 취업 준비 플랫폼 [텔링(Telling)](https://tellingreal.com/)의 프론트엔드 개발을 주도하며 모의면접 화면과 Spring 기반 AI 질문 엔진을 함께 개발했습니다.
 
 ## 대표 프로젝트
 
@@ -29,8 +29,8 @@
 ## 주로 사용하는 기술
 
 - **프론트엔드** · TypeScript, React, Next.js, TanStack Query, Zustand
-- **서버와 인프라** · NestJS, Prisma, PostgreSQL, AWS S3, Docker
-- **개발·검증** · Orval, Vitest, 브라우저 성능 분석
+- **서버와 인프라** · Java, Spring, NestJS, Prisma, PostgreSQL, AWS S3, Docker
+- **개발·검증** · Orval, Vitest, Python, Playwright, GitHub Actions
 
 ## 최근 Velog
 
